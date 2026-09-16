@@ -1,0 +1,14 @@
+{
+  "name": "duochat-backend",
+  "version": "1.0.0",
+  "description": "DuoChat Neubrutalist Private Messenger Convex Backend",
+  "scripts": {
+    "dev": "convex dev"
+  },
+  "dependencies": {
+    "convex": "^1.17.4"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.2"
+  }
+}

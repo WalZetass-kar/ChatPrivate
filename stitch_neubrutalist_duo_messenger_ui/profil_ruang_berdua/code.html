@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><title>Duo Shell</title><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "on-surface": "#1c1b1b", "on-secondary-fixed": "#1d1b19", "tertiary-fixed-dim": "#ffb2b6", "surface": "#fcf9f8", "primary-fixed": "#ffd8e6", "tertiary": "#a43946", "primary-fixed-dim": "#ffafd1", "on-error": "#ffffff", "inverse-on-surface": "#f3f0ef", "secondary-fixed-dim": "#cbc5c2", "secondary": "#615e5b", "on-secondary-fixed-variant": "#494644", "on-error-container": "#93000a", "on-tertiary-container": "#8c2735", "surface-container": "#f0eded", "surface-variant": "#e5e2e1", "primary-container": "#f6a6c8", "surface-container-low": "#f6f3f2", "outline-variant": "#d5c1c7", "primary": "#8a4968", "on-tertiary-fixed": "#40000d", "tertiary-fixed": "#ffdada", "secondary-fixed": "#e7e1de", "surface-container-highest": "#e5e2e1", "on-tertiary": "#ffffff", "error-container": "#ffdad6", "on-primary-fixed-variant": "#6f3250", "background": "#fcf9f8", "surface-container-lowest": "#ffffff", "surface-tint": "#8a4968", "on-tertiary-fixed-variant": "#842130", "surface-dim": "#dcd9d9", "surface-container-high": "#eae7e7", "on-primary-container": "#753855", "outline": "#837378", "on-secondary": "#ffffff", "on-primary-fixed": "#390623", "on-surface-variant": "#514348", "error": "#ba1a1a", "on-secondary-container": "#65625f", "inverse-surface": "#313030", "tertiary-container": "#ffa5aa", "surface-bright": "#fcf9f8", "secondary-container": "#e4dfdb", "on-primary": "#ffffff", "on-background": "#1c1b1b", "inverse-primary": "#ffafd1" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "space-lg": "1.5rem", "margin": "1rem", "space-xs": "0.25rem", "gutter": "1rem", "space-xl": "2rem", "space-md": "1rem", "space-sm": "0.5rem" }, "fontFamily": { "body-lg": ["Plus Jakarta Sans"], "label-sm": ["Plus Jakarta Sans"], "title-md": ["Plus Jakarta Sans"], "body-md": ["Plus Jakarta Sans"], "label-lg": ["Plus Jakarta Sans"], "display-sm": ["Plus Jakarta Sans"], "headline-sm": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"], "display-lg": ["Plus Jakarta Sans"] }, "fontSize": { "body-lg": ["16px", { "lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "500" }], "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "700" }], "title-md": ["17px", { "lineHeight": "22px", "letterSpacing": "-0.01em", "fontWeight": "700" }], "body-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0em", "fontWeight": "500" }], "label-lg": ["13px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "700" }], "display-sm": ["32px", { "lineHeight": "38px", "letterSpacing": "-0.02em", "fontWeight": "800" }], "headline-sm": ["20px", { "lineHeight": "26px", "letterSpacing": "-0.01em", "fontWeight": "700" }], "headline-lg": ["26px", { "lineHeight": "32px", "letterSpacing": "-0.02em", "fontWeight": "800" }], "display-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.03em", "fontWeight": "800" }] } } } };</script><style>@layer base { html, body { width: 100vw; margin: 0; padding: 0; } body { overscroll-behavior: none; } .pb-safe { padding-bottom: env(safe-area-inset-bottom, 0px); } .pt-safe { padding-top: env(safe-area-inset-top, 0px); } main > :first-child { margin-top: 0 !important; } main > :last-child { margin-bottom: 0 !important; } } ::-webkit-scrollbar { display: none; }</style></head><body class="bg-background font-body-md text-body-md text-on-surface min-h-screen flex flex-col antialiased selection:bg-primary-container selection:text-on-primary-container"><header class="fixed top-0 w-full z-50 pt-safe bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 px-margin flex items-center justify-between"><div class="flex items-center gap-space-sm"><img alt="Brand logo. - Primary color: #f6a6c8 - Font: plusJakartaSans - Mode: light - Roundness: rounded-md" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/AEtjO1XlIGFmwHaUpFG3xwwQYxr-uSRcl0P6bv5EQl7wzcTQ0eymbeS5baG5hM8qylYPxQzJKnwVTx0IhrMnqxC19SP9Al-mogBSbzjdHPVnWmdrUMcvLQ2fowwpmrlu3O3VWrIxqYjsDVdXo69i-x_1t_X_VX2O1TYFZK95PkfgOKMZ-bzDiXaGIfDiy_WFaHU7t7Y2ncHwwJhMx5gmLK9fOGKs2vVRldRupXYrBNof00aenyinr8DhOl0KkR0"/><div class="flex flex-col"><span class="font-label-sm text-label-sm text-primary uppercase tracking-wider">Duo Private</span><h1 class="font-headline-sm text-headline-sm text-on-surface leading-none">Pair Space</h1></div></div><div class="flex items-center gap-space-sm"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex-1 w-full bg-background pt-16 pb-24 px-margin flex flex-col"><div class="flex flex-col w-full pb-6 space-y-5">
+<!-- Top Navigation & Quick Actions -->
+<div class="flex items-center justify-between pt-1">
+<button class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-surface-container-lowest text-on-surface font-label-lg text-label-lg shadow-[3px_3px_0px_#171717] active:translate-x-0.5 active:translate-y-0.5 active:shadow-[1px_1px_0px_#171717] transition-transform" type="button">
+<span class="material-symbols-outlined text-[18px]">arrow_back</span>
+<span>Chat</span>
+</button>
+<div class="flex items-center gap-2">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm shadow-[2px_2px_0px_#171717]">
+<span class="w-2 h-2 rounded-full bg-[#34D399]"></span>
+        P2P Aktif
+      </span>
+<button class="inline-flex items-center gap-1 px-3 py-1.5 rounded-xl bg-surface-container-lowest text-on-surface font-label-lg text-label-lg shadow-[3px_3px_0px_#171717] active:translate-x-0.5 active:translate-y-0.5 active:shadow-[1px_1px_0px_#171717] transition-transform" type="button">
+<span>Edit</span>
+<span class="material-symbols-outlined text-[16px]">edit</span>
+</button>
+</div>
+</div>
+<!-- Hero Partner Card -->
+<div class="relative bg-primary-container text-on-surface rounded-2xl p-5 shadow-[5px_5px_0px_#171717] overflow-hidden">
+<div class="absolute -right-6 -bottom-6 w-24 h-24 rounded-full bg-primary/10 pointer-events-none"></div>
+<div class="flex flex-col items-center text-center">
+<!-- Connected Avatars -->
+<div class="relative flex items-center justify-center my-2">
+<!-- User Avatar -->
+<div class="relative z-10 w-16 h-16 rounded-full bg-surface-container-lowest flex items-center justify-center shadow-[3px_3px_0px_#171717]">
+<span aria-label="Kucing" class="text-2xl select-none" role="img">🐱</span>
+<span class="absolute -bottom-1 -left-1 px-1.5 py-0.5 rounded-full bg-surface-container-lowest font-label-sm text-[10px] shadow-[1px_1px_0px_#171717]">Kamu</span>
+</div>
+<!-- Heart Badge Anchor -->
+<div class="relative z-20 -mx-3 flex flex-col items-center">
+<div class="w-8 h-8 rounded-full bg-tertiary text-on-tertiary flex items-center justify-center shadow-[2px_2px_0px_#171717] animate-pulse">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</div>
+</div>
+<!-- Partner Avatar -->
+<div class="relative z-10 w-16 h-16 rounded-full bg-[#FFE59A] flex items-center justify-center shadow-[3px_3px_0px_#171717]">
+<span aria-label="Beruang" class="text-2xl select-none" role="img">🐻</span>
+<span class="absolute -bottom-1 -right-1 px-1.5 py-0.5 rounded-full bg-surface-container-lowest font-label-sm text-[10px] shadow-[1px_1px_0px_#171717]">Alex</span>
+</div>
+</div>
+<!-- Pill: Anniversary Counter -->
+<div class="mt-2 inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-container-lowest text-on-surface font-label-sm text-label-sm shadow-[2px_2px_0px_#171717]">
+<span class="text-tertiary">✨</span>
+<span>418 Hari Bersama</span>
+<span class="text-tertiary">✨</span>
+</div>
+<!-- Partner Info -->
+<h2 class="mt-3 font-headline-lg text-headline-lg text-on-surface tracking-tight">Alex ❤️</h2>
+<div class="mt-1 inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-surface-container-lowest/80 text-on-surface font-body-md text-body-md shadow-[1px_1px_0px_#171717]">
+<span>Lagi dengerin musik</span>
+<span class="text-base">🎧</span>
+</div>
+<!-- Live Telemetry (Battery & Sync) -->
+<div class="mt-3 flex items-center gap-2 text-on-surface-variant font-label-sm text-label-sm">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-surface-container-lowest shadow-[1px_1px_0px_#171717] text-on-surface">
+<span class="material-symbols-outlined text-[14px] text-tertiary" style="font-variation-settings: 'FILL' 1;">bolt</span>
+<span>Baterai Alex: 84%</span>
+</span>
+<span class="text-[11px] opacity-75">• Sinkron 1 mnt lalu</span>
+</div>
+<!-- Security Mesh Badge -->
+<div class="mt-4 w-full pt-3 flex items-center justify-center">
+<div class="w-full py-1.5 px-2 rounded-xl bg-surface-container-lowest text-on-surface font-label-sm text-label-sm shadow-[2px_2px_0px_#171717] flex items-center justify-center gap-1.5">
+<span class="w-2.5 h-2.5 rounded-full bg-[#34D399]"></span>
+<span class="font-bold">Terhubung Langsung</span>
+<span class="text-on-surface-variant">(P2P Mesh - No Server)</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Quick Action Trio Buttons -->
+<div class="grid grid-cols-3 gap-3">
+<!-- Call -->
+<button class="flex flex-col items-center justify-center p-3 rounded-2xl bg-[#FFE59A] text-on-surface shadow-[3px_3px_0px_#171717] active:translate-x-0.5 active:translate-y-0.5 active:shadow-[1px_1px_0px_#171717] transition-all" type="button">
+<div class="w-10 h-10 rounded-xl bg-surface-container-lowest flex items-center justify-center shadow-[2px_2px_0px_#171717] mb-1.5">
+<span class="material-symbols-outlined text-on-surface text-[22px]">phone_in_talk</span>
+</div>
+<span class="font-label-lg text-label-lg font-bold">P2P Call</span>
+<span class="font-label-sm text-[10px] text-on-surface/70">Terenkripsi</span>
+</button>
+<!-- Shared Canvas -->
+<button class="flex flex-col items-center justify-center p-3 rounded-2xl bg-primary-container text-on-surface shadow-[3px_3px_0px_#171717] active:translate-x-0.5 active:translate-y-0.5 active:shadow-[1px_1px_0px_#171717] transition-all" type="button">
+<div class="w-10 h-10 rounded-xl bg-surface-container-lowest flex items-center justify-center shadow-[2px_2px_0px_#171717] mb-1.5">
+<span class="material-symbols-outlined text-on-surface text-[22px]">draw</span>
+</div>
+<span class="font-label-lg text-label-lg font-bold">Kanvas Bareng</span>
+<span class="font-label-sm text-[10px] text-on-surface/70">Real-time</span>
+</button>
+<!-- Ping Location -->
+<button class="flex flex-col items-center justify-center p-3 rounded-2xl bg-tertiary-container text-on-surface shadow-[3px_3px_0px_#171717] active:translate-x-0.5 active:translate-y-0.5 active:shadow-[1px_1px_0px_#171717] transition-all" type="button">
+<div class="w-10 h-10 rounded-xl bg-surface-container-lowest flex items-center justify-center shadow-[2px_2px_0px_#171717] mb-1.5">
+<span class="material-symbols-outlined text-on-surface text-[22px]">near_me</span>
+</div>
+<span class="font-label-lg text-label-lg font-bold">Ping Lokasi</span>
+<span class="font-label-sm text-[10px] text-on-surface/70">Sekali Klik</span>
+</button>
+</div>
+<!-- Brankas Kenangan Bersama -->
+<div class="bg-surface-container-lowest rounded-2xl p-4 shadow-[4px_4px_0px_#171717] flex flex-col space-y-3">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-7 h-7 rounded-lg bg-secondary-container flex items-center justify-center shadow-[1.5px_1.5px_0px_#171717]">
+<span class="material-symbols-outlined text-[18px]">lock</span>
+</div>
+<h3 class="font-title-md text-title-md text-on-surface">Brankas Kenangan</h3>
+</div>
+<span class="font-label-sm text-label-sm text-primary underline cursor-pointer">Buka Kunci</span>
+</div>
+<!-- Vault Category Tabs -->
+<div class="flex gap-2 overflow-x-auto pb-1" id="vault-tabs">
+<button class="px-3 py-1.5 rounded-xl bg-secondary-container text-on-secondary-container font-label-sm text-label-sm whitespace-nowrap shadow-[2px_2px_0px_#171717] active:translate-x-0.5 active:translate-y-0.5" type="button">
+        Foto Terbakar (0)
+      </button>
+<button class="px-3 py-1.5 rounded-xl bg-primary-container text-on-primary-container font-label-sm text-label-sm whitespace-nowrap shadow-[2px_2px_0px_#171717] active:translate-x-0.5 active:translate-y-0.5" type="button">
+        Catatan Rahasia (14)
+      </button>
+<button class="px-3 py-1.5 rounded-xl bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm whitespace-nowrap shadow-[2px_2px_0px_#171717] active:translate-x-0.5 active:translate-y-0.5" type="button">
+        Audio Bisikan (6)
+      </button>
+</div>
+<!-- Mini Encrypted Preview Grid -->
+<div class="grid grid-cols-3 gap-2.5 pt-1">
+<!-- Item 1: Polaroid Memory -->
+<div class="relative rounded-xl bg-surface-container-low p-1.5 shadow-[2px_2px_0px_#171717] flex flex-col items-center">
+<div class="w-full h-20 rounded-lg overflow-hidden relative">
+<img class="w-full h-full object-cover" data-alt="Playful pastel tone polaroid photograph of two bubble teas on a sunny wooden picnic table with soft shadows, cozy date memory aesthetic, warm tones" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBUHMcvEYs8jf8CVcQuFZSrwfAfhTit-lUOjYtNV5kkgLZNq9JW7wh-DXXojiMeTTqCaAsI1C4DZ4v90rAvGRLEF5yHyKNorSi3RvcTUZrI6w6sP4BwWZErNZ7XF7_reLc_ZsF4Ackhmdne9-sfYKJPB2YiGWlGRBTqyqcd6V8B4ghD6A_tFskF1BIsK0-lrmJpyh9Py7gABYGVqEcy77NTYQkN4fBtjl2mPDiuu5XIgLfau8cIY67dyQ"/>
+<div class="absolute top-1 right-1 w-5 h-5 rounded-full bg-surface-container-lowest/90 flex items-center justify-center">
+<span class="material-symbols-outlined text-[12px] text-on-surface">lock</span>
+</div>
+</div>
+<span class="mt-1.5 font-label-sm text-[11px] truncate w-full text-center">Boba Pertama</span>
+</div>
+<!-- Item 2: Secret Note Preview -->
+<div class="relative rounded-xl bg-[#FFE59A] p-2 shadow-[2px_2px_0px_#171717] flex flex-col justify-between h-28">
+<div class="flex items-center justify-between">
+<span class="material-symbols-outlined text-[16px]">sticky_note_2</span>
+<span class="material-symbols-outlined text-[12px]">lock</span>
+</div>
+<p class="font-body-md text-[11px] leading-tight line-clamp-3 text-on-surface">
+          Rencana surprise trip ulang tahun Alex ke Bandung...
+        </p>
+<span class="font-label-sm text-[9px] opacity-70">12 Nov 2024</span>
+</div>
+<!-- Item 3: Audio Whisper Snippet -->
+<div class="relative rounded-xl bg-tertiary-fixed p-2 shadow-[2px_2px_0px_#171717] flex flex-col justify-between h-28">
+<div class="flex items-center justify-between">
+<span class="material-symbols-outlined text-[16px] text-on-tertiary-fixed">mic</span>
+<span class="material-symbols-outlined text-[12px] text-on-tertiary-fixed">lock</span>
+</div>
+<div class="flex items-center justify-center py-2">
+<div class="flex items-end gap-0.5 h-6">
+<div class="w-1 h-3 bg-tertiary rounded-full"></div>
+<div class="w-1 h-6 bg-tertiary rounded-full"></div>
+<div class="w-1 h-4 bg-tertiary rounded-full"></div>
+<div class="w-1 h-5 bg-tertiary rounded-full"></div>
+<div class="w-1 h-2 bg-tertiary rounded-full"></div>
+</div>
+</div>
+<span class="font-label-sm text-[10px] font-bold text-on-tertiary-fixed text-center">0:42 • Bisikan</span>
+</div>
+</div>
+</div>
+<!-- Pengaturan Khusus Pasangan -->
+<div class="flex flex-col space-y-3">
+<div class="flex items-center gap-2 px-1">
+<span class="material-symbols-outlined text-primary text-[20px]">tune</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Pengaturan Khusus Pasangan</h3>
+</div>
+<!-- Setting 1: Stealth Mode / Kamuflase -->
+<div class="bg-surface-container-lowest rounded-2xl p-4 shadow-[3px_3px_0px_#171717] flex items-center justify-between gap-3">
+<div class="flex items-start gap-3">
+<div class="w-10 h-10 rounded-xl bg-secondary-container flex items-center justify-center shrink-0 shadow-[2px_2px_0px_#171717] mt-0.5">
+<span class="material-symbols-outlined text-on-secondary-container text-[22px]">calculate</span>
+</div>
+<div class="flex flex-col">
+<h4 class="font-title-md text-title-md text-on-surface">Mode Stealth / Kamuflase</h4>
+<p class="font-body-md text-body-md text-on-surface-variant mt-0.5">
+            Ubah ikon aplikasi di layar HP jadi Kalkulator Biasa
+          </p>
+</div>
+</div>
+<!-- Neubrutalist Toggle ON -->
+<button class="relative inline-flex h-8 w-14 shrink-0 cursor-pointer rounded-full bg-[#34D399] p-1 shadow-[2px_2px_0px_#171717] transition-colors focus:outline-none" type="button">
+<span class="translate-x-6 inline-block h-6 w-6 transform rounded-full bg-surface-container-lowest shadow-[1px_1px_0px_#171717] transition-transform"></span>
+</button>
+</div>
+<!-- Setting 2: Expiring Messages Selector -->
+<div class="bg-surface-container-lowest rounded-2xl p-4 shadow-[3px_3px_0px_#171717] flex flex-col space-y-2.5">
+<div class="flex items-center gap-2.5">
+<div class="w-8 h-8 rounded-lg bg-[#FFE59A] flex items-center justify-center shadow-[1.5px_1.5px_0px_#171717]">
+<span class="material-symbols-outlined text-[18px]">timer</span>
+</div>
+<div class="flex flex-col">
+<h4 class="font-title-md text-title-md text-on-surface">Batas Waktu Pesan Hilang</h4>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Otomatis lenyap dari kedua perangkat</span>
+</div>
+</div>
+<!-- Pill Selector -->
+<div class="grid grid-cols-3 gap-2 pt-1">
+<button class="py-2 px-1 rounded-xl bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm text-center shadow-[2px_2px_0px_#171717] active:translate-x-0.5 active:translate-y-0.5" type="button">
+          Matikan
+        </button>
+<button class="py-2 px-1 rounded-xl bg-primary-container text-on-primary-container font-label-sm text-label-sm text-center shadow-[2px_2px_0px_#171717] active:translate-x-0.5 active:translate-y-0.5 flex items-center justify-center gap-1 font-bold" type="button">
+<span>24 Jam</span>
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+</button>
+<button class="py-2 px-1 rounded-xl bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm text-center shadow-[2px_2px_0px_#171717] active:translate-x-0.5 active:translate-y-0.5" type="button">
+          7 Hari
+        </button>
+</div>
+</div>
+<!-- Setting 3: Ghost Notification -->
+<div class="bg-surface-container-lowest rounded-2xl p-4 shadow-[3px_3px_0px_#171717] flex items-center justify-between gap-3">
+<div class="flex items-start gap-3">
+<div class="w-10 h-10 rounded-xl bg-tertiary-fixed flex items-center justify-center shrink-0 shadow-[2px_2px_0px_#171717] mt-0.5">
+<span class="material-symbols-outlined text-on-tertiary-fixed text-[22px]">visibility_off</span>
+</div>
+<div class="flex flex-col">
+<h4 class="font-title-md text-title-md text-on-surface">Notifikasi Samar</h4>
+<p class="font-body-md text-body-md text-on-surface-variant mt-0.5">
+            Tampilkan pesan palsu ('Pembaruan Sistem') saat HP terkunci
+          </p>
+</div>
+</div>
+<!-- Neubrutalist Toggle ON -->
+<button class="relative inline-flex h-8 w-14 shrink-0 cursor-pointer rounded-full bg-[#34D399] p-1 shadow-[2px_2px_0px_#171717] transition-colors focus:outline-none" type="button">
+<span class="translate-x-6 inline-block h-6 w-6 transform rounded-full bg-surface-container-lowest shadow-[1px_1px_0px_#171717] transition-transform"></span>
+</button>
+</div>
+<!-- Setting 4: Room Wallpaper Customizer -->
+<div class="bg-surface-container-lowest rounded-2xl p-4 shadow-[3px_3px_0px_#171717] flex flex-col space-y-3">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2.5">
+<div class="w-8 h-8 rounded-lg bg-surface-container-high flex items-center justify-center shadow-[1.5px_1.5px_0px_#171717]">
+<span class="material-symbols-outlined text-[18px]">palette</span>
+</div>
+<h4 class="font-title-md text-title-md text-on-surface">Ganti Wallpaper Ruang</h4>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Solid Pastel</span>
+</div>
+<!-- Color Palettes Swatches -->
+<div class="flex items-center justify-between gap-2 pt-0.5">
+<button class="w-10 h-10 rounded-xl bg-primary-container shadow-[2.5px_2.5px_0px_#171717] flex items-center justify-center active:translate-x-0.5 active:translate-y-0.5" type="button">
+<span class="material-symbols-outlined text-[16px] text-on-primary-container">check</span>
+</button>
+<button class="w-10 h-10 rounded-xl bg-[#FFE59A] shadow-[2.5px_2.5px_0px_#171717] active:translate-x-0.5 active:translate-y-0.5" type="button"></button>
+<button class="w-10 h-10 rounded-xl bg-tertiary-container shadow-[2.5px_2.5px_0px_#171717] active:translate-x-0.5 active:translate-y-0.5" type="button"></button>
+<button class="w-10 h-10 rounded-xl bg-secondary-container shadow-[2.5px_2.5px_0px_#171717] active:translate-x-0.5 active:translate-y-0.5" type="button"></button>
+<button class="w-10 h-10 rounded-xl bg-[#D8B4E2] shadow-[2.5px_2.5px_0px_#171717] active:translate-x-0.5 active:translate-y-0.5" type="button"></button>
+<button class="w-10 h-10 rounded-xl bg-surface-container-lowest shadow-[2.5px_2.5px_0px_#171717] flex items-center justify-center active:translate-x-0.5 active:translate-y-0.5" type="button">
+<span class="material-symbols-outlined text-[18px]">add</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Danger Zone -->
+<div class="pt-2">
+<button class="w-full py-3.5 px-4 rounded-2xl bg-surface-container-lowest text-error font-title-md text-title-md shadow-[3px_3px_0px_#171717] active:translate-x-0.5 active:translate-y-0.5 active:shadow-[1px_1px_0px_#171717] transition-all flex items-center justify-center gap-2" type="button">
+<span class="material-symbols-outlined text-[20px] text-error">heart_broken</span>
+<span>Putuskan Hubungan Duo</span>
+</button>
+<p class="mt-2 font-label-sm text-[11px] text-center text-on-surface-variant">
+      Semua kunci kriptografi lokal di kedua HP akan dihapus permanen.
+    </p>
+</div>
+</div></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]" data-active-classes="text-primary font-bold"><div class="flex items-center justify-around h-16 px-space-sm"><a class="flex flex-col items-center justify-center min-w-[52px] h-12 gap-space-xs text-on-surface-variant hover:text-on-surface transition-transform active:translate-x-0.5 active:translate-y-0.5" data-path="chat" href="#"><span class="material-symbols-outlined text-[24px]">forum</span><span class="font-label-sm text-label-sm">Chat</span></a><a class="flex flex-col items-center justify-center min-w-[52px] h-12 gap-space-xs text-on-surface-variant hover:text-on-surface transition-transform active:translate-x-0.5 active:translate-y-0.5" data-path="shared-canvas" href="#"><span class="material-symbols-outlined text-[24px]">draw</span><span class="font-label-sm text-label-sm">Canvas</span></a><a class="flex flex-col items-center justify-center min-w-[52px] h-12 gap-space-xs text-on-surface-variant hover:text-on-surface transition-transform active:translate-x-0.5 active:translate-y-0.5" data-path="secret-vault" href="#"><span class="material-symbols-outlined text-[24px]">photo_library</span><span class="font-label-sm text-label-sm">Vault</span></a><a aria-current="page" class="flex flex-col items-center justify-center min-w-[52px] h-12 gap-space-xs transition-transform active:translate-x-0.5 active:translate-y-0.5 text-primary font-bold" data-path="pair-space" href="#"><span class="material-symbols-outlined text-[24px]">favorite</span><span class="font-label-sm text-label-sm">Duo</span></a></div></nav></body></html>
